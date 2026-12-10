@@ -26,7 +26,7 @@ ToggleDim() {
 
     ; Create overlay GUI on-demand (only if overlay is enabled)
     if (enableOverlay && !st.gui) {
-        g := Gui("+AlwaysOnTop -Caption +ToolWindow +E0x20")
+        g := Gui("+AlwaysOnTop -Caption +ToolWindow +E0x20 -DPIScale")
         g.BackColor := "000000"
         g.Show("NoActivate") ; create HWND reliably
         if (dimAlpha < 255)
