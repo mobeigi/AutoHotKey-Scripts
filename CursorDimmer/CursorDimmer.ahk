@@ -1,6 +1,9 @@
 #Requires AutoHotkey v2.0
 #SingleInstance Force
+#Include <StartWithWindows>
+
 DllCall("SetProcessDpiAwarenessContext", "ptr", -4)
+StartWithWindows.AddToMenu(A_TrayMenu)
 
 ; Hotkey:
 ^!d::ToggleDim()

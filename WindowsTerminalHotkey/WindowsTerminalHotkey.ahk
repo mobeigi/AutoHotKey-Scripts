@@ -1,8 +1,12 @@
 #Requires AutoHotkey v2.0
 #SingleInstance Force
-#Include Explorer_v2.ahk
+#Include <Explorer_v2>
+#Include <StartWithWindows>
 
 #Warn
+
+StartWithWindows.AddToMenu(A_TrayMenu)
+
 ; Run Windows Terminal at the Explorer path, or its default directory if unavailable.
 ^!t:: {
     context := Explorer.GetContext(0, false) ; Terminal needs the folder, not the selection.

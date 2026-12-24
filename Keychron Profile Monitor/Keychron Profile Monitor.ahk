@@ -1,5 +1,6 @@
 #Requires AutoHotkey v2.0
 #SingleInstance Force
+#Include <StartWithWindows>
 Persistent()
 
 ;@Ahk2Exe-SetName Keychron Profile Monitor
@@ -7,6 +8,7 @@ Persistent()
 ;@Ahk2Exe-SetMainIcon Keychron.ico
 
 TraySetIcon(A_ScriptDir "\Keychron.ico")
+StartWithWindows.AddToMenu(A_TrayMenu)
 
 ; ---------------------------------------------------------------------------
 ; Keychron Q6 HE 8K profile monitor

@@ -50,7 +50,7 @@ ShowPollingMenu()
         }
 
         A_TrayMenu.Add()
-        StartWithWindows.AddToMenu(A_TrayMenu)
+        StartWithWindows.AddToMenu(A_TrayMenu, , {Append: true})
         A_TrayMenu.Add()
         A_TrayMenu.AddStandard()
         A_TrayMenu.Show(x, y)

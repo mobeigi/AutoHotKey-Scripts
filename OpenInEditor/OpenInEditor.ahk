@@ -1,8 +1,11 @@
 ﻿#Requires AutoHotkey v2.0
 #SingleInstance Force
-#Include Explorer_v2.ahk
+#Include <Explorer_v2>
+#Include <StartWithWindows>
 
 #Warn
+
+StartWithWindows.AddToMenu(A_TrayMenu)
 
 ; Open selected file(s) using Zed
 zedCliPath := EnvGet("LocalAppData") "\Programs\Zed\bin\Zed.exe"

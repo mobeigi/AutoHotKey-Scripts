@@ -3,7 +3,7 @@
 class StartWithWindows
 {
     ; shortcutName can match an existing .lnk. Options: WorkingDirectory,
-    ; InterpreterPath, and RequireUIAccess (for uncompiled scripts).
+    ; InterpreterPath, RequireUIAccess (for uncompiled scripts), and Append.
     static AddToMenu(menu, shortcutName := "", options?)
     {
         if shortcutName = ""
@@ -12,7 +12,14 @@ class StartWithWindows
         settings := IsSet(options) ? options : {}
         label := "Start with Windows"
 
-        menu.Add(label, this.Toggle.Bind(this, menu, label, shortcutPath, settings))
+        callback := this.Toggle.Bind(this, menu, label, shortcutPath, settings)
+        if settings.HasOwnProp("Append") && settings.Append {
+            menu.Add(label, callback)
+        } else {
+            menu.Insert("1&", label, callback)
+            if DllCall("GetMenuItemCount", "Ptr", menu.Handle, "Int") > 1
+                menu.Insert("2&")
+        }
         this.UpdateCheckmark(menu, label, shortcutPath)
     }
 
