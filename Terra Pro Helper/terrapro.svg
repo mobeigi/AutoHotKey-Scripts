@@ -1,0 +1,224 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Ergonomic wireless gaming mouse icon">
+  <defs>
+    <!-- Main matte black shell gradient -->
+    <linearGradient id="shellGrad" x1="12%" y1="8%" x2="88%" y2="92%">
+      <stop offset="0%" stop-color="#3c3d41"/>
+      <stop offset="36%" stop-color="#27282b"/>
+      <stop offset="72%" stop-color="#1b1c1f"/>
+      <stop offset="100%" stop-color="#131416"/>
+    </linearGradient>
+
+    <!-- Subtle edge lighting for ergonomic contour -->
+    <linearGradient id="rimHighlight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="16%" stop-color="#ffffff" stop-opacity="0.0"/>
+      <stop offset="82%" stop-color="#ffffff" stop-opacity="0.0"/>
+      <stop offset="94%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.04"/>
+    </linearGradient>
+
+    <!-- Palm dome soft sheen -->
+    <radialGradient id="palmSheen" cx="46%" cy="62%" r="48%">
+      <stop offset="0%" stop-color="#4c4e54" stop-opacity="0.34"/>
+      <stop offset="58%" stop-color="#26272b" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#111214" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Main click buttons subtle surface gradient -->
+    <linearGradient id="buttonGrad" x1="18%" y1="0%" x2="82%" y2="100%">
+      <stop offset="0%" stop-color="#45464b"/>
+      <stop offset="52%" stop-color="#2e2f33"/>
+      <stop offset="100%" stop-color="#222327"/>
+    </linearGradient>
+
+    <!-- Scroll wheel body gradient -->
+    <linearGradient id="wheelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#121315"/>
+      <stop offset="22%" stop-color="#2d2e33"/>
+      <stop offset="50%" stop-color="#222327"/>
+      <stop offset="80%" stop-color="#18191c"/>
+      <stop offset="100%" stop-color="#0f1012"/>
+    </linearGradient>
+
+    <!-- Soft green LED glow -->
+    <filter id="ledGlow" x="-60%" y="-120%" width="220%" height="340%">
+      <feGaussianBlur stdDeviation="2.0" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Clip path for inner shell details -->
+    <clipPath id="mouseClip">
+      <path d="
+        M 120 12
+        C 99 17, 79 27, 72 39
+        C 67 48, 67 66, 68 86
+        C 69 106, 71 124, 70 140
+        C 69 156, 65 170, 65 184
+        C 65 206, 78 227, 99 237
+        C 111 242, 122 244, 131 244
+        C 143 244, 158 238, 169 226
+        C 181 213, 186 193, 188 164
+        C 189 138, 190 108, 191 80
+        C 192 60, 191 48, 185 40
+        C 176 28, 155 18, 137 14
+        L 137 18
+        Q 128.5 16.5, 120 18
+        Z
+      "/>
+    </clipPath>
+  </defs>
+
+  <!-- Main Ergonomic Mouse Shell -->
+  <path
+    id="mouse-body"
+    d="
+      M 120 12
+      C 99 17, 79 27, 72 39
+      C 67 48, 67 66, 68 86
+      C 69 106, 71 124, 70 140
+      C 69 156, 65 170, 65 184
+      C 65 206, 78 227, 99 237
+      C 111 242, 122 244, 131 244
+      C 143 244, 158 238, 169 226
+      C 181 213, 186 193, 188 164
+      C 189 138, 190 108, 191 80
+      C 192 60, 191 48, 185 40
+      C 176 28, 155 18, 137 14
+      L 137 18
+      Q 128.5 16.5, 120 18
+      Z
+    "
+    fill="url(#shellGrad)"
+    stroke="#0c0d0e"
+    stroke-width="2"
+    stroke-linejoin="round"
+  />
+
+  <!-- Soft lighting overlays clipped to shell -->
+  <g clip-path="url(#mouseClip)">
+    <rect x="60" y="10" width="136" height="238" fill="url(#palmSheen)"/>
+    <rect x="60" y="10" width="136" height="238" fill="url(#rimHighlight)"/>
+
+    <!-- Left & Right Main Button Surfaces -->
+    <path
+      d="
+        M 120 12
+        C 99 17, 79 27, 72 39
+        C 71 58, 73 88, 78 112
+        C 80 119, 84 122, 91 122
+        L 168 122
+        C 175 122, 179 119, 181 112
+        C 185 90, 188 63, 186 41
+        C 176 28, 155 18, 137 14
+        L 137 78
+        L 120 78
+        Z
+      "
+      fill="url(#buttonGrad)"
+    />
+
+    <!-- Center Recessed Channel (above and around scroll wheel) -->
+    <path
+      d="M 120 17 Q 128.5 15.5, 137 17 L 137 79 L 120 79 Z"
+      fill="#121315"
+    />
+  </g>
+
+  <!-- Button Seam Lines (Horizontal + Curved Side Cuts + Vertical Center Split) -->
+  <path
+    d="
+      M 71 42
+      C 71 62, 74 90, 78 112
+      C 80 119, 84 122, 91 122
+      L 168 122
+      C 175 122, 179 119, 181 112
+      C 185 90, 188 63, 187 43
+    "
+    fill="none"
+    stroke="#0c0d0e"
+    stroke-width="2.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Vertical seam between LMB and RMB -->
+  <line x1="128.5" y1="78" x2="128.5" y2="122" stroke="#0c0d0e" stroke-width="2.2"/>
+  <!-- Channel side borders -->
+  <line x1="120" y1="16" x2="120" y2="78" stroke="#0b0c0d" stroke-width="1.8"/>
+  <line x1="137" y1="17" x2="137" y2="78" stroke="#0b0c0d" stroke-width="1.8"/>
+
+  <!-- Left Side Thumb Buttons (Forward & Back) -->
+  <!-- Forward (upper) thumb button -->
+  <path
+    d="M 67.5 76 C 69.6 76, 71.0 78, 71.4 82 L 73.6 114 C 73.8 117.5, 72.3 119.5, 70.0 119.8 L 69.2 119.8 C 68.2 106, 67.5 90, 67.5 76 Z"
+    fill="#242528"
+    stroke="#0d0e10"
+    stroke-width="1.5"
+    stroke-linejoin="round"
+  />
+  <!-- Back (lower) thumb button -->
+  <path
+    d="M 69.8 124.5 C 72.0 124.5, 73.3 126.5, 73.5 130.0 L 75.0 163.0 C 75.1 166.2, 73.7 168.0, 71.2 168.0 L 67.8 168.0 C 68.5 153, 69.6 138, 69.8 124.5 Z"
+    fill="#232427"
+    stroke="#0d0e10"
+    stroke-width="1.5"
+    stroke-linejoin="round"
+  />
+
+  <!-- Green Status LED Indicator -->
+  <rect
+    x="124.5"
+    y="26.5"
+    width="8"
+    height="3.2"
+    rx="1.6"
+    fill="#82fa7d"
+    filter="url(#ledGlow)"
+  />
+  <rect
+    x="125.5"
+    y="27.2"
+    width="6"
+    height="1.8"
+    rx="0.9"
+    fill="#ddffda"
+  />
+
+  <!-- Scroll Wheel Recess & Bright Side Slits -->
+  <rect
+    x="121.0"
+    y="40.0"
+    width="15.0"
+    height="38.0"
+    rx="4.8"
+    fill="#eceef2"
+    stroke="#0b0c0d"
+    stroke-width="1.2"
+  />
+
+  <!-- Scroll Wheel Core -->
+  <rect
+    x="123.6"
+    y="39.0"
+    width="9.8"
+    height="40.0"
+    rx="2.8"
+    fill="url(#wheelGrad)"
+    stroke="#0b0c0d"
+    stroke-width="1.4"
+  />
+
+  <!-- Scroll Wheel Tactile Ridges -->
+  <g stroke="#44464c" stroke-width="1.05" stroke-linecap="round" opacity="0.8">
+    <line x1="125.4" y1="44.0" x2="131.6" y2="44.0"/>
+    <line x1="125.4" y1="48.0" x2="131.6" y2="48.0"/>
+    <line x1="125.4" y1="52.0" x2="131.6" y2="52.0"/>
+    <line x1="125.4" y1="56.0" x2="131.6" y2="56.0"/>
+    <line x1="125.4" y1="60.0" x2="131.6" y2="60.0"/>
+    <line x1="125.4" y1="64.0" x2="131.6" y2="64.0"/>
+    <line x1="125.4" y1="68.0" x2="131.6" y2="68.0"/>
+    <line x1="125.4" y1="72.0" x2="131.6" y2="72.0"/>
+  </g>
+</svg>
